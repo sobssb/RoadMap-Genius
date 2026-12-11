@@ -107,7 +107,7 @@ const Nav = () => {
   });
 
   return (
-    <nav ref={nav} className="sticky top-0 overflow-hidden">
+    <nav ref={nav} className="sticky top-0 overflow-hidden  z-200">
       <section className="nav-bg bg-gray-200 py-1.5 px-3 mt-3 mx-3 rounded-3xl flex justify-between flex-col md:flex-row md:items-center relative z-100">
         <div className="grow flex justify-between items-center">
           <div className="grow w-10 nav-logo">
@@ -127,11 +127,14 @@ const Nav = () => {
 
           <div className="flex md:hidden md:grow nav-burger">
             {isClicked ? (
-              <FaTimes onClick={handleToggle} className="cursor-pointer" />
+              <FaTimes
+                onClick={handleToggle}
+                className="cursor-pointer text-2xl"
+              />
             ) : (
               <RxHamburgerMenu
                 onClick={handleToggle}
-                className="cursor-pointer"
+                className="cursor-pointer text-2xl"
               />
             )}
           </div>
@@ -151,7 +154,7 @@ const Nav = () => {
       {/* {isClicked && ( */}
       <section
         ref={sidebarRef}
-        className="md:hidden fixed inset-0 bg-gray-950 text-white px-3 h-dvh pt-20 text-3xl z-10 invisible"
+        className="md:hidden fixed inset-0 bg-gray-950 text-white px-3 h-dvh pt-20 text-3xl z-50 invisible"
         onClick={handleToggle}
       >
         <NavLinks />
