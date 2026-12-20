@@ -1,4 +1,5 @@
 import image from "../../assets/1002536708_LE_upscale_ultra_size_of_changes_10_intensity_10_remove_background_general_clip_to_object_on.jpg";
+import Button from "../../components/Button";
 
 const HeroSection = () => {
   return (
@@ -14,13 +15,11 @@ const HeroSection = () => {
         </p>
 
         <div className="font-bold text-[15px] flex flex-row gap-2.5 my-3">
-          <button className="bg-blue-800 text-white rounded-3xl py-2 px-5">
-            Search careers
-          </button>
-
-          <button className="border-2 border-blue-800 text-blue-800 rounded-3xl py-2 px-5">
-            Explore careers
-          </button>
+          <Button className="bg-blue-800 text-white" title="Search careers" />
+          <Button
+            className="border-2 border-blue-800 text-blue-800"
+            title="Explore careers"
+          />
         </div>
       </section>
 

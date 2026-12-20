@@ -16,7 +16,7 @@ export const PopularCareerContent = (): PopularCareerType => {
       title: "Frontend developer",
       field: "Technology",
       description:
-        "Build the parts of websites and steps that peoplesee and use.",
+        "Build the parts of websites and steps that people see and use.",
       routeLink: "/search",
       link: "View roadmap",
     },

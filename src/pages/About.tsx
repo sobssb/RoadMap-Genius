@@ -1,11 +1,15 @@
-
+import AboutRoad from "../layout/aboutLayout/AboutRoad";
+import HowItsMade from "../layout/aboutLayout/HowItsMade";
+import FAQ from "../layout/homelayout/FAQ";
 
 const About = () => {
   return (
-    <div>
-      <h2>This is about</h2>
-    </div>
-  )
-}
+    <main>
+      <AboutRoad />
+      <HowItsMade />
+      <FAQ />
+    </main>
+  );
+};
 
-export default About
+export default About;

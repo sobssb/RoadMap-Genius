@@ -4,7 +4,7 @@ import { type Model } from "../store/EasyPeasy";
 import NavLinks from "./NavLinks";
 import logo from "../assets/roadmap logo.png";
 import { NavLinkContent } from "../content/NavLinkContent";
-
+import Button from "./Button";
 import { useNavigate } from "react-router";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -142,12 +142,11 @@ const Nav = () => {
 
         <div className="hidden grow md:flex flex-row  items-center justify-between gap-2 ">
           <NavLinks />
-          <button
-            className="cta bg-blue-800 text-white py-2 px-2 rounded-3xl cursor-pointer"
+          <Button
+            className="cta bg-blue-800 text-white py-2 px-2  cursor-pointer"
             onClick={() => navigate(filterNavLink?.routeLink ?? "/")}
-          >
-            {filterNavLink?.linkName}
-          </button>
+            title={filterNavLink?.linkName}
+          />
         </div>
       </section>
 
@@ -160,12 +159,11 @@ const Nav = () => {
         <NavLinks />
 
         {/* call to action */}
-        <button
-          className="md:bg-blue-800 md:py-2 md:px-2 rounded-3xl cursor-pointer mt-5 md:mt-0 md:text-white text-blue-800"
+        <Button
+          className="md:bg-blue-800 md:py-2 md:px-2  cursor-pointer mt-5 md:mt-0 md:text-white text-blue-800"
           onClick={() => navigate(filterNavLink?.routeLink ?? "/")}
-        >
-          {filterNavLink?.linkName}
-        </button>
+          title={filterNavLink?.linkName}
+        />
       </section>
       {/* )} */}
     </nav>
